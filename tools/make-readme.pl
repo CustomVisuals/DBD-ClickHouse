@@ -3,7 +3,7 @@
 # Dev-only; not shipped (see MANIFEST.SKIP).
 use strict; use warnings;
 use Pod::Text;
-my %keep = map { $_ => 1 } ('NAME', 'SYNOPSIS', 'DESCRIPTION', 'REQUIREMENTS', 'INSTALLATION', 'TESTING', 'AUTHOR', 'COPYRIGHT AND LICENSE', 'SEE ALSO');
+my %keep = map { $_ => 1 } ('NAME', 'SYNOPSIS', 'DESCRIPTION', 'REQUIREMENTS', 'INSTALLATION', 'TESTING', 'LIMITATIONS', 'AUTHOR', 'COPYRIGHT AND LICENSE', 'SEE ALSO');
 open my $in, '<', 'lib/DBD/ClickHouse.pm' or die $!;
 my ($pod, $on, $cur) = ('', 0, '');
 while (<$in>) {
